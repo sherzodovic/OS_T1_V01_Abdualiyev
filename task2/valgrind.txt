@@ -1,0 +1,18 @@
+==488== Memcheck, a memory error detector
+==488== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==488== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==488== Command: ./main
+==488== 
+=== 2-topshiriq, 1-variant: dinamik massivni teskarilash ===
+Massiv o'lchamini kiriting (1..1000000): Manzil (a) = 0x4a7f0c0, hajmi = 20 bayt
+a[0] = a[1] = a[2] = a[3] = a[4] = Asl massiv    : 1 2 3 4 5 
+Teskari massiv: 5 4 3 2 1 
+==488== 
+==488== HEAP SUMMARY:
+==488==     in use at exit: 0 bytes in 0 blocks
+==488==   total heap usage: 3 allocs, 3 frees, 8,212 bytes allocated
+==488== 
+==488== All heap blocks were freed -- no leaks are possible
+==488== 
+==488== For lists of detected and suppressed errors, rerun with: -s
+==488== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
